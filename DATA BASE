@@ -1,0 +1,140 @@
+📌 AI Development Prompt
+
+PROMPT:
+
+Build a full-stack, cloud-based Church Management System (CMS) with two main interfaces:
+
+Admin Interface
+
+Congregation Interface
+
+The system must manage and monitor all church programs and provide real-time daily schedules to the congregation.
+
+🔹 Core Requirements
+1️⃣ Architecture
+
+Cloud-based deployment (AWS / Azure / Firebase / Supabase)
+
+REST API backend
+
+Responsive web application (mobile-friendly)
+
+Role-based authentication (Admin, Member)
+
+Secure login and JWT authentication
+
+2️⃣ Database Design
+
+Create relational database tables for:
+
+Users (id, name, email, password, role)
+
+Programs (id, title, description, date, start_time, end_time, location)
+
+Daily_Schedule (id, date)
+
+Program_Assignments (schedule_id, program_id)
+
+Announcements (id, title, message, date_posted)
+
+Ministries (id, name, leader)
+
+Attendance (id, program_id, member_id, check_in_time)
+
+Use proper foreign keys and indexing.
+
+3️⃣ Admin Interface Features
+
+Dashboard overview (today’s programs, attendance stats)
+
+Create/Edit/Delete programs
+
+Create full-day schedule
+
+Manage announcements
+
+Manage ministries
+
+View attendance reports
+
+Export reports (PDF/CSV)
+
+4️⃣ Congregation Interface Features
+
+View today’s full-day program schedule
+
+View upcoming programs
+
+Receive announcements
+
+Register for programs
+
+View ministry information
+
+Personal profile management
+
+5️⃣ Daily Schedule Requirement
+
+The system must:
+
+Automatically generate a full-day schedule view
+
+Display programs in chronological order
+
+Allow filtering by date
+
+Show start time, end time, and location
+
+6️⃣ Notifications
+
+Email notifications for new programs
+
+Optional SMS integration
+
+Push notifications (if mobile app version added later)
+
+7️⃣ Technology Stack Suggestion
+
+Frontend: React / Next.js
+
+Backend: Node.js (Express) OR Django
+
+Database: PostgreSQL
+
+Cloud Hosting: AWS / Vercel / Firebase
+
+Authentication: JWT + bcrypt
+
+8️⃣ Security Requirements
+
+Role-based access control
+
+Encrypted passwords
+
+Secure API endpoints
+
+Admin-only data modification
+
+9️⃣ UI Requirements
+
+Modern clean design
+
+Church branding capability
+
+Calendar-style schedule view
+
+Dark and light mode
+
+Deliver:
+
+Database schema
+
+Backend API structure
+
+Frontend component structure
+
+Deployment guide
+
+Sample seed data
+
+The system should be scalable and suitable for a medium to large church.
